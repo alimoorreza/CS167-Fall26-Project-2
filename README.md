@@ -1,4 +1,4 @@
-# CS 167 Project 2: 
+# CS 167 Project-2 (Extra-Credit/Optional): 
 
 ## Project Description: 🎥 🍿
 For this project, you should use this [_Bird Species dataset_](https://analytics.drake.edu/~reza/teaching/cs167_sp25/dataset/bird_species_v1.zip). This dataset can also be found on Blackboard for CS167. While in class, we focused on basic-level categorization, such as binary classification of dogs vs. cats or multi-class classification of bikes, cats, dogs, and persons. In this project, our interest lies in a more __fine-grained visual categorization (FGVC)__ of a biological domain ie, _birds_. This field has a well-studied taxonomy and offers valuable ecological applications. You should use the provided Bird Species dataset to train a deep neural network model, enabling it to predict the specific species of a bird when provided with any future image. Imagine how cool it would be if you could deploy this model to an iPhone or an Android app, allowing people worldwide to use it while hiking or exploring the Amazon rainforest.
@@ -7,7 +7,7 @@ For this project, you should use this [_Bird Species dataset_](https://analytics
 </div>
 
 ## Project 2 Notebook:
-You should use this [_Project_2_starter notebook_](https://github.com/alimoorreza/CS167-Fall26-Project-2/blob/main/Project2_starter.ipynb). It contains the most crucial part, i.e., the code for three CNNs: AlexNet, VGGNet, and ResNet. For other machine learning functions, you can borrow them from previous notebooks, such as [Day25: CNN finetuning (Colab version)](https://github.com/alimoorreza/CS167-fall25-notes/blob/main/Day25_CNN_finetuning.ipynb) or [Day25: CNN finetuning (Kaggle version)](https://github.com/alimoorreza/CS167-fall26-notes/blob/main/Day25_CNN_finetuning_kaggle.ipynb).
+You should use this [_Project_2_starter notebook_](https://github.com/alimoorreza/CS167-Fall26-Project-2/blob/main/Project2_starter.ipynb). It contains the most crucial part, i.e., the code for three CNNs: AlexNet, VGGNet, and ResNet. For other machine learning functions, you can borrow them from previous notebooks, such as [Day25: CNN finetuning (Colab version)](https://github.com/alimoorreza/CS167-fall26-notes/blob/main/Day25_CNN_finetuning_colab.ipynb).
 
 ## Learning Objectives: 📝
 For this project, you will be fine-tuning pretrained convolutional neural networks (CNNs) for fine-grained categorization of bird species. As a machine learning tool, you will use the PyTorch and scikit-learn libraries to conduct a machine learning experiment, and your write-up will require you to explain what you did and interpret the results. This directly addresses three of the course learning objectives stated in the syllabus:
