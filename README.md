@@ -53,7 +53,7 @@ You need to create a Colab notebook starting from here [_Project_2_starter noteb
 
 # Rubric and Grading
 Project #2 will be graded using the following rubric. I strongly suggest evaluating your project using this rubric before turning it in.
-It consists of two criteria: 1) Description/Writing (12 points), and 2) Code (7 points). The details of the rubrics are as follows:
+It consists of two criteria: 1) Description/Writing (14 points), and 2) Code (6 points). The details of the rubrics are as follows:
 
 | **Description/Writing**          |**I think I deserve:**   |**Actual Grade**|**Notes** |
 | :------------------------------- | -------: | ----: |:---- |
